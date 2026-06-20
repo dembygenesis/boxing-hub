@@ -1,0 +1,133 @@
+/* ============================================================
+   DESIGN 6 — "GETTY EMBED SLOT"
+   Design 5 + a real Getty editorial-embed slot on THE MOMENT.
+   All selectors prefixed `d6-`.
+   ============================================================ */
+
+.d6-root { --bg: #060609; --ink: #f5f5fa; --muted: #87878f; color: var(--ink); background: var(--bg); }
+
+/* ---------- COALESCE PORTRAIT ---------- */
+.d6-coalesce { position: relative; width: 100%; display: grid; place-items: center; }
+.d6-coalesce--hero { height: 70vh; }
+.d6-coalesce--card { aspect-ratio: 1 / 1; }
+.d6-glow { position: absolute; inset: 0; background: radial-gradient(58% 50% at 50% 42%, var(--accent) 0%, transparent 62%); opacity: 0.28; filter: blur(10px); animation: d6-breathe 7s ease-in-out infinite; }
+@keyframes d6-breathe { 0%,100% { opacity: 0.22; } 50% { opacity: 0.36; } }
+.d6-portrait {
+  position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; filter: grayscale(0.35) contrast(1.08);
+  -webkit-mask-image: radial-gradient(72% 80% at 50% 42%, #000 38%, transparent 78%), linear-gradient(180deg, transparent 0%, #000 14%, #000 70%, transparent 100%);
+  mask-image: radial-gradient(72% 80% at 50% 42%, #000 38%, transparent 78%), linear-gradient(180deg, transparent 0%, #000 14%, #000 70%, transparent 100%);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+  animation: d6-emerge 1.2s cubic-bezier(.2,.8,.2,1) both;
+}
+@keyframes d6-emerge { from { opacity: 0; transform: scale(1.06); } to { opacity: 1; transform: none; } }
+.d6-portrait-tint { position: absolute; inset: 0; z-index: 2; pointer-events: none; background: radial-gradient(60% 55% at 50% 40%, transparent 50%, var(--bg) 92%); }
+.d6-fallback { position: relative; z-index: 1; width: 70%; height: 70%; display: grid; place-items: center; }
+.d6-fallback span { font-family: 'Anton', sans-serif; font-size: clamp(3rem, 9vw, 7rem); filter: drop-shadow(0 0 30px currentColor); }
+
+/* ---------- CREDIT LINE ---------- */
+.d6-credit { display: inline-flex; align-items: center; gap: 6px; font-size: 0.7rem; color: #7d7d88; letter-spacing: 0.3px; }
+.d6-credit a { color: #a6a6b2; text-decoration: underline; text-underline-offset: 2px; }
+.d6-credit a:hover { color: var(--accent); }
+.d6-credit-cam { opacity: 0.7; }
+.d6-credit--hero { margin-top: 18px; justify-content: center; }
+.d6-credit--overlay { position: absolute; left: 12px; bottom: 12px; z-index: 4; background: rgba(6,6,9,0.7); backdrop-filter: blur(6px); padding: 5px 9px; border-radius: 999px; border: 1px solid #20202b; }
+
+/* ---------- ROSTER ---------- */
+.d6-roster { max-width: 1180px; margin: 0 auto; padding: 0 20px 90px; }
+.d6-masthead { padding: 72px 0 40px; text-align: center; }
+.d6-eyebrow { color: var(--muted); letter-spacing: 4px; text-transform: uppercase; font-size: 0.72rem; font-weight: 700; }
+.d6-logo {
+  font-family: 'Anton', sans-serif; font-size: clamp(3.5rem, 13vw, 9rem); letter-spacing: 6px; line-height: 0.9; margin-top: 10px;
+  background: linear-gradient(180deg, #fff 0%, #ffd23f 130%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 44px rgba(255, 210, 63, 0.18));
+}
+.d6-tagline { margin-top: 14px; color: var(--muted); font-size: clamp(0.85rem, 2.5vw, 1.15rem); font-weight: 500; }
+.d6-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1080px; margin: 0 auto; }
+.d6-card { position: relative; cursor: pointer; text-align: center; border-radius: 22px; background: transparent; color: var(--ink); font-family: inherit; padding: 14px 14px 26px; border: none;
+  opacity: 0; animation: d6-rise 0.7s forwards cubic-bezier(.2,.8,.2,1); transition: transform 0.3s cubic-bezier(.2,.8,.2,1); }
+@keyframes d6-rise { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+.d6-card:hover { transform: translateY(-8px); }
+.d6-card:hover .d6-glow { opacity: 0.5; }
+.d6-card:hover .d6-portrait { filter: grayscale(0) contrast(1.12); }
+.d6-card-copy { margin-top: -18px; position: relative; z-index: 3; }
+.d6-card-why { color: var(--accent); font-weight: 900; letter-spacing: 2px; font-size: 0.66rem; }
+.d6-card-hook { margin-top: 8px; font-size: 1.12rem; line-height: 1.35; font-weight: 700; padding: 0 6px; }
+.d6-card-name { margin-top: 14px; font-family: 'Anton', sans-serif; font-size: 1.7rem; letter-spacing: 0.5px; }
+.d6-card-rec { margin-top: 4px; color: var(--muted); font-size: 0.8rem; letter-spacing: 0.5px; }
+.d6-footer { text-align: center; margin-top: 60px; color: #44444f; font-size: 0.8rem; letter-spacing: 1px; }
+
+/* ---------- PROFILE ---------- */
+.d6-profile { animation: d6-fade 0.4s ease; }
+@keyframes d6-fade { from { opacity: 0; } to { opacity: 1; } }
+.d6-back { position: sticky; top: 16px; z-index: 30; margin: 16px 0 -52px 16px; background: rgba(10,10,16,0.7); backdrop-filter: blur(10px); border: 1px solid #2a2a35; color: var(--ink); padding: 10px 18px; border-radius: 999px; font-family: inherit; font-weight: 700; font-size: 0.85rem; cursor: pointer; transition: border-color 0.2s, transform 0.2s; }
+.d6-back:hover { border-color: var(--accent); transform: translateX(-3px); }
+
+.d6-fold { position: relative; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 6vw 90px; }
+.d6-fold .d6-coalesce { max-width: 600px; }
+.d6-fold-copy { position: relative; z-index: 4; text-align: center; max-width: 900px; margin-top: -26px; }
+.d6-fold-kicker { font-weight: 900; letter-spacing: 5px; font-size: clamp(0.78rem, 2vw, 1rem); text-transform: uppercase; animation: d6-pop 0.7s 0.2s both; }
+.d6-fold-hook { font-family: 'Anton', sans-serif; font-weight: 400; margin-top: 18px; font-size: clamp(2.2rem, 6.5vw, 5rem); line-height: 1.0; letter-spacing: 0.5px; max-width: 18ch; margin-inline: auto; text-shadow: 0 10px 50px rgba(0,0,0,0.6); animation: d6-pop 0.9s 0.3s both; }
+@keyframes d6-pop { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+.d6-fold-id { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 24px; animation: d6-pop 0.9s 0.45s both; }
+.d6-fold-name { font-weight: 900; font-size: clamp(1rem, 2.5vw, 1.35rem); }
+.d6-fold-rec { color: #c2c2cc; font-weight: 700; font-size: clamp(0.82rem, 2vw, 1rem); letter-spacing: 0.5px; }
+.d6-scrollcue { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 9px; color: var(--muted); font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; animation: d6-bob 1.8s ease-in-out infinite; }
+.d6-chevron { width: 12px; height: 12px; border-right: 2px solid; border-bottom: 2px solid; transform: rotate(45deg); }
+@keyframes d6-bob { 0%,100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, 8px); } }
+
+.d6-story { max-width: 880px; margin: 0 auto; padding: 70px 6vw 40px; }
+.d6-story-text { font-size: clamp(1.2rem, 3vw, 1.7rem); line-height: 1.65; color: #e8e8f0; }
+.d6-story-text::first-letter { font-family: 'Anton', sans-serif; font-size: 3.2em; line-height: 0.8; float: left; margin: 6px 14px 0 0; color: var(--accent); }
+
+/* ---------- THE MOMENT ---------- */
+.d6-momentwrap { max-width: 1020px; margin: 0 auto; padding: 24px 6vw; }
+.d6-moment { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); background: linear-gradient(135deg, #101018, #0a0a10); border: 1px solid #20202b; border-radius: 18px; overflow: hidden; }
+.d6-moment-media { position: relative; min-height: 360px; background: #0a0a10; display: grid; }
+.d6-moment-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; filter: grayscale(0.25) contrast(1.06); -webkit-mask-image: linear-gradient(90deg, #000 60%, transparent 100%); mask-image: linear-gradient(90deg, #000 60%, transparent 100%); }
+/* Posters are portrait + text-heavy: show the whole thing, no crop, no fade. */
+.d6-moment-img--poster { object-fit: contain; object-position: center; filter: none; padding: 16px; background: #07070b; -webkit-mask-image: none; mask-image: none; }
+.d6-moment-fallback { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(circle at 40% 30%, color-mix(in srgb, var(--accent) 35%, transparent), #0a0a10 70%); }
+.d6-moment-fallback span { font-size: 3rem; }
+.d6-moment-badge { position: absolute; top: 14px; left: 14px; z-index: 4; background: rgba(6,6,9,0.78); backdrop-filter: blur(6px); border: 1px solid color-mix(in srgb, var(--accent) 60%, #2a2a35); color: var(--accent); font-weight: 900; letter-spacing: 1.5px; font-size: 0.62rem; padding: 6px 10px; border-radius: 999px; }
+.d6-moment-body { padding: 32px; border-left: 4px solid var(--accent); }
+.d6-moment-kicker { color: var(--accent); font-weight: 900; letter-spacing: 2px; font-size: 0.8rem; }
+.d6-moment-title { font-family: 'Anton', sans-serif; font-size: clamp(1.6rem, 4.5vw, 2.5rem); margin: 12px 0 14px; line-height: 1.05; }
+.d6-moment-text { font-size: clamp(1rem, 2.4vw, 1.2rem); line-height: 1.6; color: #d0d0d8; }
+.d6-moment-cap { margin-top: 16px; padding-top: 14px; border-top: 1px solid #1c1c25; font-size: 0.82rem; font-style: italic; color: #9a9aa6; line-height: 1.4; }
+.d6-moment-note { max-width: 1020px; margin: 14px auto 0; padding: 0 6vw; font-size: 0.78rem; color: #5e5e68; line-height: 1.5; text-align: center; }
+
+/* Getty embed container — let the widget size itself */
+.d6-getty { position: relative; z-index: 1; width: 100%; min-height: 360px; display: grid; place-items: center; background: #000; overflow: auto; }
+.d6-getty :where(a, iframe, img) { max-width: 100%; }
+
+/* Paste tool */
+.d6-getty-tool { margin-top: 18px; }
+.d6-getty-btn { background: color-mix(in srgb, var(--accent) 14%, #0e0e15); border: 1px dashed color-mix(in srgb, var(--accent) 55%, #2a2a35); color: var(--accent); font-family: inherit; font-weight: 700; font-size: 0.82rem; padding: 11px 16px; border-radius: 12px; cursor: pointer; width: 100%; transition: background 0.2s; }
+.d6-getty-btn:hover { background: color-mix(in srgb, var(--accent) 22%, #0e0e15); }
+.d6-getty-input { width: 100%; min-height: 90px; margin-top: 4px; resize: vertical; background: #07070b; border: 1px solid #2a2a35; border-radius: 12px; color: #d6d6de; font-family: ui-monospace, monospace; font-size: 0.74rem; line-height: 1.45; padding: 12px; }
+.d6-getty-input:focus { outline: none; border-color: var(--accent); }
+.d6-getty-clear { margin-top: 8px; background: none; border: none; color: #8a8a96; font-family: inherit; font-size: 0.76rem; cursor: pointer; padding: 4px 0; }
+.d6-getty-clear:hover { color: var(--accent); }
+
+@media (max-width: 760px) {
+  .d6-moment { grid-template-columns: 1fr; }
+  .d6-moment-media { min-height: 300px; }
+  .d6-moment-img, .d6-moment-fallback { -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 100%); mask-image: linear-gradient(180deg, #000 60%, transparent 100%); }
+  .d6-moment-body { border-left: none; border-top: 4px solid var(--accent); }
+}
+
+.d6-stats-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 0; margin-top: 50px; padding: 36px 6vw; border-top: 1px solid #16161f; border-bottom: 1px solid #16161f; background: #0a0a10; }
+.d6-stat { flex: 1; min-width: 110px; text-align: center; padding: 8px; }
+.d6-stat-value { font-family: 'Anton', sans-serif; font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1; }
+.d6-stat-label { margin-top: 8px; font-size: 0.72rem; font-weight: 700; letter-spacing: 2px; color: var(--muted); }
+
+.d6-beef { padding: 70px 6vw; max-width: 980px; margin: 0 auto; }
+.d6-section-kicker { font-family: 'Anton', sans-serif; font-size: clamp(1.4rem, 4vw, 2.4rem); letter-spacing: 1px; margin-bottom: 22px; }
+.d6-beef-list { display: flex; flex-wrap: wrap; gap: 12px; }
+.d6-beef-tag { border: 1px solid #2a2a35; background: #0e0e15; padding: 12px 20px; border-radius: 999px; font-weight: 700; font-size: 0.95rem; transition: border-color 0.2s, transform 0.2s; }
+.d6-beef-tag:hover { border-color: var(--accent); transform: translateY(-3px); }
+
+.d6-verdict { text-align: center; padding: 60px 6vw 110px; max-width: 900px; margin: 0 auto; }
+.d6-verdict-kicker { color: var(--muted); font-weight: 700; letter-spacing: 3px; font-size: 0.8rem; margin-bottom: 18px; }
+.d6-verdict-text { font-family: 'Anton', sans-serif; font-size: clamp(1.6rem, 5vw, 3rem); line-height: 1.15; background: linear-gradient(180deg, #fff, var(--accent) 160%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }

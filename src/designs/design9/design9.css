@@ -1,0 +1,159 @@
+/* ============================================================
+   DESIGN 9 — "RISE · PEAK · FINALITY"
+   Design 8's arc, finished with an EPILOGUE (minimal stats woven
+   into how it ended), then a "WHO'S NEXT" curiosity close.
+   Prefix `d9-`.
+   ============================================================ */
+
+.d9-root { --bg: #060609; --ink: #f5f5fa; --muted: #87878f; color: var(--ink); background: var(--bg); }
+
+/* ---------- COALESCE PORTRAIT ---------- */
+.d9-coalesce { position: relative; width: 100%; display: grid; place-items: center; }
+.d9-coalesce--hero { height: 70vh; }
+.d9-coalesce--card { aspect-ratio: 1 / 1; }
+.d9-glow { position: absolute; inset: 0; background: radial-gradient(58% 50% at 50% 42%, var(--accent) 0%, transparent 62%); opacity: 0.28; filter: blur(10px); animation: d9-breathe 7s ease-in-out infinite; }
+@keyframes d9-breathe { 0%,100% { opacity: 0.22; } 50% { opacity: 0.36; } }
+.d9-portrait {
+  position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; filter: grayscale(0.35) contrast(1.08);
+  -webkit-mask-image: radial-gradient(72% 80% at 50% 42%, #000 38%, transparent 78%), linear-gradient(180deg, transparent 0%, #000 14%, #000 70%, transparent 100%);
+  mask-image: radial-gradient(72% 80% at 50% 42%, #000 38%, transparent 78%), linear-gradient(180deg, transparent 0%, #000 14%, #000 70%, transparent 100%);
+  -webkit-mask-composite: source-in; mask-composite: intersect; animation: d9-emerge 1.2s cubic-bezier(.2,.8,.2,1) both;
+}
+@keyframes d9-emerge { from { opacity: 0; transform: scale(1.06); } to { opacity: 1; transform: none; } }
+.d9-portrait-tint { position: absolute; inset: 0; z-index: 2; pointer-events: none; background: radial-gradient(60% 55% at 50% 40%, transparent 50%, var(--bg) 92%); }
+.d9-fallback { position: relative; z-index: 1; width: 70%; height: 70%; display: grid; place-items: center; }
+.d9-fallback span { font-family: 'Anton', sans-serif; font-size: clamp(3rem, 9vw, 7rem); filter: drop-shadow(0 0 30px currentColor); }
+
+.d9-credit { display: inline-flex; align-items: center; gap: 6px; font-size: 0.7rem; color: #7d7d88; letter-spacing: 0.3px; }
+.d9-credit a { color: #a6a6b2; text-decoration: underline; text-underline-offset: 2px; }
+.d9-credit a:hover { color: var(--accent); }
+.d9-credit-cam { opacity: 0.7; }
+.d9-credit--cap { margin-top: 8px; }
+
+/* ---------- ROSTER ---------- */
+.d9-roster { max-width: 1280px; margin: 0 auto; padding: 0 20px 90px; }
+.d9-masthead { padding: 72px 0 40px; text-align: center; }
+.d9-eyebrow { color: var(--muted); letter-spacing: 4px; text-transform: uppercase; font-size: 0.72rem; font-weight: 700; }
+.d9-logo {
+  font-family: 'Anton', sans-serif; font-size: clamp(3.5rem, 13vw, 9rem); letter-spacing: 6px; line-height: 0.9; margin-top: 10px;
+  background: linear-gradient(180deg, #fff 0%, #f9c80e 130%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 44px rgba(249, 200, 14, 0.2));
+}
+.d9-tagline { margin-top: 14px; color: var(--muted); font-size: clamp(0.85rem, 2.5vw, 1.15rem); font-weight: 500; }
+.d9-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 26px; }
+.d9-card { position: relative; cursor: pointer; text-align: center; border-radius: 22px; background: transparent; color: var(--ink); font-family: inherit; padding: 12px 12px 22px; border: none;
+  opacity: 0; animation: d9-rise 0.7s forwards cubic-bezier(.2,.8,.2,1); transition: transform 0.3s cubic-bezier(.2,.8,.2,1); }
+@keyframes d9-rise { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+.d9-card:hover { transform: translateY(-8px); }
+.d9-card:hover .d9-glow { opacity: 0.5; }
+.d9-card:hover .d9-portrait { filter: grayscale(0) contrast(1.12); }
+.d9-card-copy { margin-top: -16px; position: relative; z-index: 3; }
+.d9-card-why { color: var(--accent); font-weight: 900; letter-spacing: 2px; font-size: 0.62rem; }
+.d9-card-hook { margin-top: 8px; font-size: 1.02rem; line-height: 1.35; font-weight: 700; padding: 0 4px; }
+.d9-card-name { margin-top: 12px; font-family: 'Anton', sans-serif; font-size: 1.55rem; letter-spacing: 0.5px; }
+.d9-card-moment { margin-top: 6px; color: var(--muted); font-size: 0.7rem; letter-spacing: 0.3px; }
+.d9-footer { text-align: center; margin-top: 60px; color: #44444f; font-size: 0.8rem; letter-spacing: 1px; }
+
+/* ---------- PROFILE ---------- */
+.d9-profile { animation: d9-fade 0.4s ease; }
+@keyframes d9-fade { from { opacity: 0; } to { opacity: 1; } }
+.d9-back { position: sticky; top: 16px; z-index: 30; margin: 16px 0 -52px 16px; background: rgba(10,10,16,0.7); backdrop-filter: blur(10px); border: 1px solid #2a2a35; color: var(--ink); padding: 10px 18px; border-radius: 999px; font-family: inherit; font-weight: 700; font-size: 0.85rem; cursor: pointer; transition: border-color 0.2s, transform 0.2s; }
+.d9-back:hover { border-color: var(--accent); transform: translateX(-3px); }
+
+.d9-fold { position: relative; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 6vw 90px; }
+.d9-fold .d9-coalesce { max-width: 600px; }
+.d9-fold-copy { position: relative; z-index: 4; text-align: center; max-width: 900px; margin-top: -26px; }
+.d9-fold-kicker { font-weight: 900; letter-spacing: 5px; font-size: clamp(0.78rem, 2vw, 1rem); text-transform: uppercase; animation: d9-pop 0.7s 0.2s both; }
+.d9-fold-hook { font-family: 'Anton', sans-serif; font-weight: 400; margin-top: 18px; font-size: clamp(2.2rem, 6.5vw, 5rem); line-height: 1.0; letter-spacing: 0.5px; max-width: 18ch; margin-inline: auto; text-shadow: 0 10px 50px rgba(0,0,0,0.6); animation: d9-pop 0.9s 0.3s both; }
+@keyframes d9-pop { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+.d9-fold-id { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 24px; animation: d9-pop 0.9s 0.45s both; }
+.d9-fold-name { font-weight: 900; font-size: clamp(1rem, 2.5vw, 1.35rem); }
+.d9-fold-rec { color: #c2c2cc; font-weight: 700; font-size: clamp(0.82rem, 2vw, 1rem); letter-spacing: 0.5px; }
+.d9-scrollcue { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 9px; color: var(--muted); font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; animation: d9-bob 1.8s ease-in-out infinite; }
+.d9-chevron { width: 12px; height: 12px; border-right: 2px solid; border-bottom: 2px solid; transform: rotate(45deg); }
+@keyframes d9-bob { 0%,100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, 8px); } }
+
+.d9-story { max-width: 880px; margin: 0 auto; padding: 70px 6vw 30px; }
+.d9-story-text { font-size: clamp(1.2rem, 3vw, 1.7rem); line-height: 1.65; color: #e8e8f0; }
+.d9-story-text::first-letter { font-family: 'Anton', sans-serif; font-size: 3.2em; line-height: 0.8; float: left; margin: 6px 14px 0 0; color: var(--accent); }
+
+/* ---------- THE MOMENT (vertical, full) ---------- */
+.d9-momentwrap { max-width: 760px; margin: 0 auto; padding: 24px 6vw; }
+.d9-moment { background: linear-gradient(135deg, #101018, #0a0a10); border: 1px solid #20202b; border-left: 4px solid var(--accent); border-radius: 18px; overflow: hidden; }
+.d9-moment-head { padding: 30px 30px 22px; }
+.d9-moment-kicker { color: var(--accent); font-weight: 900; letter-spacing: 2px; font-size: 0.8rem; }
+.d9-moment-title { font-family: 'Anton', sans-serif; font-size: clamp(1.7rem, 5vw, 2.6rem); margin: 12px 0 14px; line-height: 1.05; }
+.d9-moment-text { font-size: clamp(1rem, 2.5vw, 1.22rem); line-height: 1.6; color: #d0d0d8; }
+.d9-moment-figure { margin: 0; }
+.d9-moment-imgwrap { position: relative; background: #000; }
+.d9-moment-img { display: block; width: 100%; height: auto; }
+.d9-moment-fallback { display: grid; place-items: center; min-height: 320px; background: radial-gradient(circle at 40% 30%, color-mix(in srgb, var(--accent) 35%, transparent), #0a0a10 70%); }
+.d9-moment-fallback span { font-size: 3rem; }
+.d9-moment-badge { position: absolute; top: 14px; left: 14px; background: rgba(6,6,9,0.78); backdrop-filter: blur(6px); border: 1px solid color-mix(in srgb, var(--accent) 60%, #2a2a35); color: var(--accent); font-weight: 900; letter-spacing: 1.5px; font-size: 0.62rem; padding: 6px 10px; border-radius: 999px; }
+.d9-moment-cap { padding: 18px 30px 26px; font-size: 0.92rem; line-height: 1.5; color: #c2c2cc; font-style: italic; }
+
+/* ---------- GALLERY ---------- */
+.d9-gallery { max-width: 1100px; margin: 0 auto; padding: 50px 6vw 20px; }
+.d9-gallery-kicker { font-family: 'Anton', sans-serif; font-size: clamp(1.5rem, 4.5vw, 2.6rem); letter-spacing: 1px; }
+.d9-gallery-sub { color: var(--muted); margin: 6px 0 26px; font-size: 0.95rem; }
+.d9-gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.d9-gallery-card { text-align: left; cursor: pointer; background: #0e0e15; border: 1px solid #1c1c25; border-radius: 16px; overflow: hidden; color: var(--ink); font-family: inherit; padding: 0; transition: transform 0.25s, border-color 0.25s; }
+.d9-gallery-card:hover { transform: translateY(-6px); border-color: var(--accent); }
+.d9-gallery-imgwrap { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #000; }
+.d9-gallery-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.d9-gallery-card:hover .d9-gallery-img { transform: scale(1.06); }
+.d9-gallery-round { position: absolute; top: 10px; left: 10px; background: var(--accent); color: #07070b; font-weight: 900; letter-spacing: 1px; font-size: 0.66rem; padding: 5px 9px; border-radius: 6px; }
+.d9-gallery-cap { padding: 14px 16px 18px; font-size: 0.88rem; line-height: 1.45; color: #cfcfd8; }
+
+/* ---------- BEEF ---------- */
+.d9-beef { padding: 56px 6vw 30px; max-width: 980px; margin: 0 auto; }
+.d9-section-kicker { font-family: 'Anton', sans-serif; font-size: clamp(1.4rem, 4vw, 2.4rem); letter-spacing: 1px; margin-bottom: 22px; }
+.d9-beef-list { display: flex; flex-wrap: wrap; gap: 12px; }
+.d9-beef-tag { border: 1px solid #2a2a35; background: #0e0e15; padding: 12px 20px; border-radius: 999px; font-weight: 700; font-size: 0.95rem; transition: border-color 0.2s, transform 0.2s; }
+.d9-beef-tag:hover { border-color: var(--accent); transform: translateY(-3px); }
+
+/* ---------- EPILOGUE / FINALITY ---------- */
+.d9-epilogue { max-width: 760px; margin: 0 auto; padding: 50px 6vw 30px; text-align: center; }
+.d9-epi-rule { width: 60px; height: 2px; background: var(--accent); margin: 0 auto 26px; opacity: 0.8; }
+.d9-epi-kicker { font-family: 'Anton', sans-serif; font-size: clamp(1.4rem, 4vw, 2.2rem); letter-spacing: 2px; color: #cfcfd8; }
+.d9-epi-chapters { margin: 30px auto 0; max-width: 620px; text-align: left; display: flex; flex-direction: column; gap: 22px; }
+.d9-epi-chapter { display: flex; gap: 16px; align-items: flex-start; }
+.d9-epi-tag { flex-shrink: 0; font-family: 'Anton', sans-serif; font-size: 1.1rem; color: var(--accent); width: 56px; padding-top: 2px; }
+.d9-epi-text { font-size: clamp(1rem, 2.5vw, 1.15rem); line-height: 1.6; color: #d6d6de; }
+.d9-epi-highlights { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 40px; margin: 40px 0 36px; padding: 26px 0; border-top: 1px solid #18181f; border-bottom: 1px solid #18181f; }
+.d9-epi-stat { text-align: center; }
+.d9-epi-stat-value { font-family: 'Anton', sans-serif; font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1; }
+.d9-epi-stat-label { margin-top: 6px; font-size: 0.66rem; font-weight: 700; letter-spacing: 2px; color: var(--muted); }
+.d9-epi-closing { font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(1.4rem, 4.5vw, 2.4rem); line-height: 1.25; max-width: 22ch; margin: 0 auto; background: linear-gradient(180deg, #fff, var(--accent) 175%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+
+/* ---------- MINI STATS (non-epilogue fighters) ---------- */
+.d9-mini { display: flex; justify-content: center; gap: 18px 48px; flex-wrap: wrap; padding: 40px 6vw; }
+.d9-mini-stat { display: flex; flex-direction: column; align-items: center; }
+.d9-mini-value { font-family: 'Anton', sans-serif; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1; }
+.d9-mini-label { margin-top: 6px; font-size: 0.66rem; font-weight: 700; letter-spacing: 2px; color: var(--muted); }
+.d9-verdict { text-align: center; padding: 20px 6vw 30px; max-width: 900px; margin: 0 auto; }
+.d9-verdict-kicker { color: var(--muted); font-weight: 700; letter-spacing: 3px; font-size: 0.8rem; margin-bottom: 18px; }
+.d9-verdict-text { font-family: 'Anton', sans-serif; font-size: clamp(1.6rem, 5vw, 3rem); line-height: 1.15; background: linear-gradient(180deg, #fff, var(--accent) 160%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+
+/* ---------- WHO'S NEXT ---------- */
+.d9-whonext { text-align: center; padding: 70px 6vw 120px; cursor: pointer; transition: background 0.3s; }
+.d9-whonext:hover { background: radial-gradient(60% 100% at 50% 100%, color-mix(in srgb, var(--accent) 10%, transparent), transparent); }
+.d9-whonext-line { width: 1px; height: 50px; background: linear-gradient(#2a2a35, transparent); margin: 0 auto 24px; }
+.d9-whonext-sub { color: var(--muted); font-style: italic; font-size: 0.95rem; margin-bottom: 10px; }
+.d9-whonext-title { font-family: 'Anton', sans-serif; font-size: clamp(2.4rem, 9vw, 6rem); letter-spacing: 1px; line-height: 0.9; background: linear-gradient(180deg, #fff, var(--accent) 150%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.d9-whonext-cta { display: inline-block; margin-top: 22px; color: var(--muted); font-weight: 700; letter-spacing: 1px; font-size: 0.85rem; transition: color 0.2s; }
+.d9-whonext:hover .d9-whonext-cta { color: var(--accent); }
+
+/* ---------- LIGHTBOX ---------- */
+.d9-lb { position: fixed; inset: 0; z-index: 100; background: rgba(4,4,7,0.94); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; padding: 4vh 4vw; animation: d9-fade 0.2s ease; }
+.d9-lb-figure { margin: 0; max-width: 1000px; max-height: 92vh; display: flex; flex-direction: column; }
+.d9-lb-round { align-self: flex-start; background: var(--accent); color: #07070b; font-weight: 900; letter-spacing: 1px; font-size: 0.72rem; padding: 6px 12px; border-radius: 6px; margin-bottom: 10px; }
+.d9-lb-img { max-width: 100%; max-height: 74vh; object-fit: contain; border-radius: 10px; }
+.d9-lb-cap { margin-top: 14px; color: #e2e2ea; font-size: 1rem; line-height: 1.5; max-width: 70ch; }
+.d9-lb-count { display: block; margin-top: 8px; color: var(--muted); font-weight: 700; font-size: 0.8rem; letter-spacing: 1px; }
+.d9-lb-close { position: absolute; top: 18px; right: 22px; background: none; border: none; color: #fff; font-size: 1.8rem; cursor: pointer; line-height: 1; opacity: 0.8; }
+.d9-lb-close:hover { opacity: 1; }
+.d9-lb-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.08); border: 1px solid #2a2a35; color: #fff; width: 52px; height: 52px; border-radius: 50%; font-size: 2rem; line-height: 1; cursor: pointer; transition: background 0.2s, border-color 0.2s; }
+.d9-lb-nav:hover { background: rgba(255,255,255,0.16); border-color: var(--accent); }
+.d9-lb-prev { left: 2vw; } .d9-lb-next { right: 2vw; }
