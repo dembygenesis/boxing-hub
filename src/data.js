@@ -21,7 +21,7 @@ export const fighters = [
       imgKind: 'subject',
       imgCaption: 'Manny Pacquiao — the man Márquez chased for eight years and finally caught.',
       imgCredit: { author: 'Robert Oswald P. Alfiler / Philippine News Agency', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Former_senator_Manny_Pacquiao_speaks_in_event_(10-01-2025)_(cropped).jpg' },
-      realImg: '/moments/marquez-ko.jpg',
+      realImg: 'moments/marquez-ko.jpg',
       realImgKind: 'actual',
       realImgCaption: 'The aftermath: Pacquiao face-down, Márquez up on the ropes — MGM Grand, Dec 8 2012.',
       realImgCredit: { author: 'Getty Images (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2272914-how-juan-manuel-marquezs-knockout-punch-changed-everything-for-manny-pacquiao' },
@@ -29,10 +29,10 @@ export const fighters = [
     beef: ['Manny Pacquiao (4 wars)', 'Floyd Mayweather (L)', 'Marco Antonio Barrera'],
     verdict: 'The most patient assassin boxing has produced. He waited a career for one punch — and it was worth it.',
     gallery: [
-      { round: 'ROUND 3', img: '/moments/gallery/mq-r3.jpg', caption: 'Márquez lands a right hand and drops Pacquiao — his first knockdown of the entire four-fight series.', credit: { author: 'AP / thefightcity', license: 'editorial — local test use', source: 'https://www.thefightcity.com/a-history-of-violence-pacquiao-vs-marquez-iv/' } },
-      { round: 'ROUND 5', img: '/moments/gallery/mq-r5.jpeg', caption: 'Pacquiao answers — a straight left rocks Márquez and sends him touching the canvas. Knockdowns even.', credit: { author: 'Getty / thefightcity', license: 'editorial — local test use', source: 'https://www.thefightcity.com/a-history-of-violence-pacquiao-vs-marquez-iv/' } },
-      { round: 'ROUND 6', img: '/moments/gallery/mq-punch.jpg', caption: 'The perfect counter right lands flush as Pacquiao lunges in — sweat flying off his head.', credit: { author: 'Getty / thefightcity', license: 'editorial — local test use', source: 'https://www.thefightcity.com/a-history-of-violence-pacquiao-vs-marquez-iv/' } },
-      { round: 'ROUND 6', img: '/moments/marquez-ko.jpg', caption: 'The aftermath: Pacquiao face-down, Márquez up on the ropes. Eight years, one punch.', credit: { author: 'Getty (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2272914-how-juan-manuel-marquezs-knockout-punch-changed-everything-for-manny-pacquiao' } },
+      { round: 'ROUND 3', img: 'moments/gallery/mq-r3.jpg', caption: 'Márquez lands a right hand and drops Pacquiao — his first knockdown of the entire four-fight series.', credit: { author: 'AP / thefightcity', license: 'editorial — local test use', source: 'https://www.thefightcity.com/a-history-of-violence-pacquiao-vs-marquez-iv/' } },
+      { round: 'ROUND 5', img: 'moments/gallery/mq-r5.jpeg', caption: 'Pacquiao answers — a straight left rocks Márquez and sends him touching the canvas. Knockdowns even.', credit: { author: 'Getty / thefightcity', license: 'editorial — local test use', source: 'https://www.thefightcity.com/a-history-of-violence-pacquiao-vs-marquez-iv/' } },
+      { round: 'ROUND 6', img: 'moments/gallery/mq-punch.jpg', caption: 'The perfect counter right lands flush as Pacquiao lunges in — sweat flying off his head.', credit: { author: 'Getty / thefightcity', license: 'editorial — local test use', source: 'https://www.thefightcity.com/a-history-of-violence-pacquiao-vs-marquez-iv/' } },
+      { round: 'ROUND 6', img: 'moments/marquez-ko.jpg', caption: 'The aftermath: Pacquiao face-down, Márquez up on the ropes. Eight years, one punch.', credit: { author: 'Getty (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2272914-how-juan-manuel-marquezs-knockout-punch-changed-everything-for-manny-pacquiao' } },
     ],
     epilogue: {
       kicker: 'HOW IT ENDED',
@@ -74,7 +74,7 @@ export const fighters = [
       imgKind: 'subject',
       imgCaption: 'Errol Spence Jr. — undefeated and undisputed, until this night.',
       imgCredit: { author: 'Texas A&M University-Commerce Marketing Comms', license: 'CC BY 2.0', source: 'https://commons.wikimedia.org/wiki/File:Errol_Spence,_Jr.jpg' },
-      realImg: '/moments/crawford-spence-action.jpg',
+      realImg: 'moments/crawford-spence-action.jpg',
       realImgKind: 'actual',
       realImgCaption: 'Crawford lands clean on Spence, round 5 — T-Mobile Arena, July 29 2023.',
       realImgCredit: { author: 'Getty Images (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/10084353-terence-crawford-beats-errol-spence-jr-by-tko-in-unified-welterweight-title-fight' },
@@ -82,9 +82,9 @@ export const fighters = [
     beef: ['Errol Spence Jr. (W, TKO)', 'Canelo Álvarez (W, up two divisions)', 'Israil Madrimov (W)'],
     verdict: 'The purest boxing brain of his generation. History will rank him far higher than his era ever did.',
     gallery: [
-      { round: 'ROUND 2', img: '/moments/gallery/crawford-g1.jpg', caption: 'Spence sits dazed on the canvas for the first time in his career as Crawford stalks away.', credit: { author: 'Getty (via The Fight City)', license: 'editorial — local test use', source: 'https://www.thefightcity.com/spence-vs-crawford-virtuoso-performance-boxing/' } },
-      { round: 'ROUND 7', img: '/moments/gallery/crawford-g2.jpg', caption: 'Crawford rips home a clean shot that snaps Spence\'s head sideways in a spray of sweat.', credit: { author: 'Getty (via The Fight City)', license: 'editorial — local test use', source: 'https://www.thefightcity.com/spence-vs-crawford-virtuoso-performance-boxing/' } },
-      { round: 'THE FINISH', img: '/moments/gallery/crawford-g3.jpg', caption: 'Referee Harvey Dock throws his arms wide in round nine — the TKO, and the undisputed crown.', credit: { author: 'Getty (via The Fight City)', license: 'editorial — local test use', source: 'https://www.thefightcity.com/spence-vs-crawford-virtuoso-performance-boxing/' } },
+      { round: 'ROUND 2', img: 'moments/gallery/crawford-g1.jpg', caption: 'Spence sits dazed on the canvas for the first time in his career as Crawford stalks away.', credit: { author: 'Getty (via The Fight City)', license: 'editorial — local test use', source: 'https://www.thefightcity.com/spence-vs-crawford-virtuoso-performance-boxing/' } },
+      { round: 'ROUND 7', img: 'moments/gallery/crawford-g2.jpg', caption: 'Crawford rips home a clean shot that snaps Spence\'s head sideways in a spray of sweat.', credit: { author: 'Getty (via The Fight City)', license: 'editorial — local test use', source: 'https://www.thefightcity.com/spence-vs-crawford-virtuoso-performance-boxing/' } },
+      { round: 'THE FINISH', img: 'moments/gallery/crawford-g3.jpg', caption: 'Referee Harvey Dock throws his arms wide in round nine — the TKO, and the undisputed crown.', credit: { author: 'Getty (via The Fight City)', license: 'editorial — local test use', source: 'https://www.thefightcity.com/spence-vs-crawford-virtuoso-performance-boxing/' } },
     ],
     memento: {
       lead: [
@@ -113,7 +113,7 @@ export const fighters = [
       imgKind: 'actual',
       imgCaption: 'Broner in the ring, 2012 — the peak-"Problem" era the story is about.',
       imgCredit: { author: 'Bryan Horowitz', license: 'CC BY-SA 2.0', source: 'https://commons.wikimedia.org/wiki/File:Adrien_Broner_vs._Antonio_DeMarco.jpg' },
-      realImg: '/moments/broner-fight.jpg',
+      realImg: 'moments/broner-fight.jpg',
       realImgKind: 'actual',
       realImgCaption: 'Broner in the ring vs. DeMarco, 2012 — the peak-"Problem" era (the hair-brush itself is HBO-only).',
       realImgCredit: { author: 'Bryan Horowitz', license: 'CC BY-SA 2.0', source: 'https://commons.wikimedia.org/wiki/File:Adrien_Broner_vs._Antonio_DeMarco.jpg' },
@@ -121,8 +121,8 @@ export const fighters = [
     beef: ['Mikey Garcia (L)', 'Marcos Maidana (L)', 'Manny Pacquiao (L)'],
     verdict: 'A first-ballot what-if. The talent was Hall of Fame. The discipline never showed up.',
     gallery: [
-      { round: 'vs DeMARCO', img: '/moments/gallery/broner-g1.jpg', caption: 'Alone on the corner stool at Boardwalk Hall — the calm before he dismantled DeMarco for the lightweight crown.', credit: { author: 'Bryan Horowitz', license: 'CC BY-SA 2.0', source: 'https://commons.wikimedia.org/wiki/File:Adrien_Broner_2012.jpg' } },
-      { round: 'THE WIN', img: '/moments/gallery/broner-g2.jpg', caption: 'Red-robed with the belt over his shoulder, swarmed by his entourage — the absolute peak of the promise.', credit: { author: 'Bryan Horowitz', license: 'CC BY-SA 2.0', source: 'https://commons.wikimedia.org/wiki/File:Adrien_Broner_with_his_new_belt.jpg' } },
+      { round: 'vs DeMARCO', img: 'moments/gallery/broner-g1.jpg', caption: 'Alone on the corner stool at Boardwalk Hall — the calm before he dismantled DeMarco for the lightweight crown.', credit: { author: 'Bryan Horowitz', license: 'CC BY-SA 2.0', source: 'https://commons.wikimedia.org/wiki/File:Adrien_Broner_2012.jpg' } },
+      { round: 'THE WIN', img: 'moments/gallery/broner-g2.jpg', caption: 'Red-robed with the belt over his shoulder, swarmed by his entourage — the absolute peak of the promise.', credit: { author: 'Bryan Horowitz', license: 'CC BY-SA 2.0', source: 'https://commons.wikimedia.org/wiki/File:Adrien_Broner_with_his_new_belt.jpg' } },
     ],
     memento: {
       lead: [
@@ -146,7 +146,7 @@ export const fighters = [
     moment: {
       title: '91 seconds vs Spinks, 1988',
       text: 'Michael Spinks was undefeated and ranked. Tyson erased him in a minute and a half. The division didn\'t recover for years.',
-      realImg: '/moments/tyson-iconic.jpg',
+      realImg: 'moments/tyson-iconic.jpg',
       realImgKind: 'actual',
       realImgCaption: 'Tyson in the ring draped in all four belts — the undisputed-champ peak.',
       realImgCredit: { author: 'Kevin McManus (attrib.)', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_the_most_iconic_photo.jpg' },
@@ -154,9 +154,9 @@ export const fighters = [
     beef: ['Evander Holyfield (the ear)', 'Buster Douglas (the upset)', 'Lennox Lewis'],
     verdict: 'The most frightening peak boxing has ever produced. Whether it lasted is the tragedy.',
     gallery: [
-      { round: '1988', img: '/moments/gallery/tyson-g1.jpg', caption: 'Tyson looms over a buckling Michael Spinks against the Trump Plaza ropes during the 91-second demolition.', credit: { author: 'Bill Apter / KO Magazine', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_knocks_out_Michael_Spinks.jpg' } },
-      { round: '91 SECONDS', img: '/moments/gallery/tyson-g2.jpg', caption: 'Spinks sprawled flat as the referee waves it off and Tyson stands over the wreckage — fight over at 91 seconds.', credit: { author: 'El Gráfico #3587', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_knocks_out_Michael_Spinks_(2).jpg' } },
-      { round: '1986', img: '/moments/gallery/tyson-g3.jpg', caption: 'A 20-year-old Tyson rips a right that sends Trevor Berbick lurching sideways — the night he became the youngest heavyweight champ.', credit: { author: 'Jeff Robins / AP', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_vs._Trevor_Berbick.jpg' } },
+      { round: '1988', img: 'moments/gallery/tyson-g1.jpg', caption: 'Tyson looms over a buckling Michael Spinks against the Trump Plaza ropes during the 91-second demolition.', credit: { author: 'Bill Apter / KO Magazine', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_knocks_out_Michael_Spinks.jpg' } },
+      { round: '91 SECONDS', img: 'moments/gallery/tyson-g2.jpg', caption: 'Spinks sprawled flat as the referee waves it off and Tyson stands over the wreckage — fight over at 91 seconds.', credit: { author: 'El Gráfico #3587', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_knocks_out_Michael_Spinks_(2).jpg' } },
+      { round: '1986', img: 'moments/gallery/tyson-g3.jpg', caption: 'A 20-year-old Tyson rips a right that sends Trevor Berbick lurching sideways — the night he became the youngest heavyweight champ.', credit: { author: 'Jeff Robins / AP', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_vs._Trevor_Berbick.jpg' } },
     ],
     memento: {
       lead: [
@@ -180,7 +180,7 @@ export const fighters = [
     moment: {
       title: 'The Rumble in the Jungle, 1974',
       text: 'Nobody gave him a chance against Foreman. He leaned on the ropes, ate bombs for seven rounds, let Foreman punch himself empty — then knocked him out. "Rope-a-dope" entered the language that night.',
-      realImg: '/moments/ali-foreman.jpg',
+      realImg: 'moments/ali-foreman.jpg',
       realImgKind: 'actual',
       realImgCaption: 'The knockout itself — Ali standing as the ref counts over Foreman on the canvas, Kinshasa 1974.',
       realImgCredit: { author: 'United Press International', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Muhammad_Ali_watching_George_Foreman_on_the_canvas.jpg' },
@@ -188,9 +188,9 @@ export const fighters = [
     beef: ['Joe Frazier (3 wars)', 'George Foreman', 'Sonny Liston'],
     verdict: 'The standard everyone else is measured against. Not just for fighting.',
     gallery: [
-      { round: 'ROPE-A-DOPE', img: '/moments/gallery/ali-g1.jpg', caption: 'Foreman lunges with a heavy right while Ali leans back into the ropes, letting it sail past — draining the champion punch by punch.', credit: { author: 'Unknown', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Foreman_tira_golpe_a_clay.jpg' } },
-      { round: 'ROUND 7', img: '/moments/gallery/ali-g2.jpg', caption: 'Ali\'s straight right cracks home and sends a spray of sweat flying off Foreman\'s head.', credit: { author: 'Ed Kolenovsky / AP', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Muhammad_Ali%27s_right_knocks_perspiration_from_head_of_George_Foreman_in_the_7th_round.jpg' } },
-      { round: 'THE FINISH', img: '/moments/gallery/ali-g3.jpg', caption: 'Foreman slumps to his knees as the referee moves in and Ali waits in the far corner — the upset complete.', credit: { author: 'United Press International', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Muhammad_Ali_standing_over_George_Foreman.jpg' } },
+      { round: 'ROPE-A-DOPE', img: 'moments/gallery/ali-g1.jpg', caption: 'Foreman lunges with a heavy right while Ali leans back into the ropes, letting it sail past — draining the champion punch by punch.', credit: { author: 'Unknown', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Foreman_tira_golpe_a_clay.jpg' } },
+      { round: 'ROUND 7', img: 'moments/gallery/ali-g2.jpg', caption: 'Ali\'s straight right cracks home and sends a spray of sweat flying off Foreman\'s head.', credit: { author: 'Ed Kolenovsky / AP', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Muhammad_Ali%27s_right_knocks_perspiration_from_head_of_George_Foreman_in_the_7th_round.jpg' } },
+      { round: 'THE FINISH', img: 'moments/gallery/ali-g3.jpg', caption: 'Foreman slumps to his knees as the referee moves in and Ali waits in the far corner — the upset complete.', credit: { author: 'United Press International', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Muhammad_Ali_standing_over_George_Foreman.jpg' } },
     ],
     memento: {
       lead: [
@@ -214,7 +214,7 @@ export const fighters = [
     moment: {
       title: 'Becoming undisputed vs Plant, 2021',
       text: 'Four belts, one division, one night. He dropped Caleb Plant and made himself the first-ever undisputed super middleweight champ of the four-belt era.',
-      realImg: '/moments/canelo-plant-ko.jpg',
+      realImg: 'moments/canelo-plant-ko.jpg',
       realImgKind: 'actual',
       realImgCaption: 'Canelo walks off as Plant lies on the canvas — MGM Grand, Nov 6 2021.',
       realImgCredit: { author: 'Getty Images (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2950210-canelo-alvarez-beats-caleb-plant-via-tko-to-unify-super-middleweight-titles' },
@@ -222,9 +222,9 @@ export const fighters = [
     beef: ['Gennady Golovkin (3 fights)', 'Floyd Mayweather (L, his only real schooling)', 'Dmitry Bivol (L)'],
     verdict: 'The most complete fighter of his generation. The A-side of the whole sport.',
     gallery: [
-      { round: 'ROUND 11', img: '/moments/gallery/canelo-g1.jpg', caption: 'Canelo plants his feet and rips a thudding right hand flush onto Plant, snapping his head back along the ropes.', credit: { author: 'Al Bello / Getty', license: 'editorial — local test use', source: 'https://www.cbsnews.com/losangeles/news/canelo-alvarez-stops-caleb-plant-to-become-undisputed-168-pound-champ/' } },
-      { round: 'THE KNOCKDOWN', img: '/moments/gallery/canelo-g2.jpg', caption: 'Canelo wheels away in triumph the instant Plant crashes to the canvas in the 11th — the beginning of the end.', credit: { author: 'AP / Steve Marcus (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2950210-canelo-alvarez-beats-caleb-plant-via-tko-to-unify-super-middleweight-titles' } },
-      { round: 'UNDISPUTED', img: '/moments/gallery/canelo-g3.jpg', caption: 'Crowned and draped in all four belts before the Mexican flag — the division\'s first undisputed champion.', credit: { author: 'Al Bello / Getty', license: 'editorial — local test use', source: 'https://www.cbsnews.com/losangeles/news/canelo-alvarez-stops-caleb-plant-to-become-undisputed-168-pound-champ/' } },
+      { round: 'ROUND 11', img: 'moments/gallery/canelo-g1.jpg', caption: 'Canelo plants his feet and rips a thudding right hand flush onto Plant, snapping his head back along the ropes.', credit: { author: 'Al Bello / Getty', license: 'editorial — local test use', source: 'https://www.cbsnews.com/losangeles/news/canelo-alvarez-stops-caleb-plant-to-become-undisputed-168-pound-champ/' } },
+      { round: 'THE KNOCKDOWN', img: 'moments/gallery/canelo-g2.jpg', caption: 'Canelo wheels away in triumph the instant Plant crashes to the canvas in the 11th — the beginning of the end.', credit: { author: 'AP / Steve Marcus (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2950210-canelo-alvarez-beats-caleb-plant-via-tko-to-unify-super-middleweight-titles' } },
+      { round: 'UNDISPUTED', img: 'moments/gallery/canelo-g3.jpg', caption: 'Crowned and draped in all four belts before the Mexican flag — the division\'s first undisputed champion.', credit: { author: 'Al Bello / Getty', license: 'editorial — local test use', source: 'https://www.cbsnews.com/losangeles/news/canelo-alvarez-stops-caleb-plant-to-become-undisputed-168-pound-champ/' } },
     ],
     memento: {
       lead: [
@@ -248,7 +248,7 @@ export const fighters = [
     moment: {
       title: 'The body shot heard round the world, 2023',
       text: 'Against Ryan Garcia he dug a left hook to the body so vicious that Garcia, undefeated and dangerous, simply chose to stay down. A body shot that ended a superfight.',
-      realImg: '/moments/tank-garcia.jpg',
+      realImg: 'moments/tank-garcia.jpg',
       realImgKind: 'actual',
       realImgCaption: 'Gervonta drops Ryan Garcia — T-Mobile Arena, April 22 2023.',
       realImgCredit: { author: 'Getty Images (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/10073347-gervonta-davis-defeats-ryan-garcia-by-knockout-in-battle-of-lightweight-superstars' },
@@ -256,9 +256,9 @@ export const fighters = [
     beef: ['Ryan Garcia (W)', 'Rolly Romero', 'Frank Martin'],
     verdict: 'The most must-see knockout artist in the sport right now. Appointment violence.',
     gallery: [
-      { round: 'ROUND 2', img: '/moments/gallery/tank-g1.jpg', caption: 'Garcia crumples to the canvas in his "KING RY" trunks as Tank looms over the first knockdown of the night.', credit: { author: 'AP (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/10073347-gervonta-davis-defeats-ryan-garcia-by-knockout-in-battle-of-lightweight-superstars' } },
-      { round: 'THE BODY SHOT', img: '/moments/gallery/tank-g2.jpg', caption: 'Folded on one knee against the ropes, unable to breathe after the seventh-round liver shot, Garcia is counted out.', credit: { author: 'AP (via Sky Sports)', license: 'editorial — local test use', source: 'https://www.skysports.com/boxing/news/12183/12864002/gervonta-davis-knocks-out-ryan-garcia-with-vicious-body-shot-to-stay-undefeated' } },
-      { round: 'TANK WINS', img: '/moments/gallery/tank-g3.jpg', caption: 'Surrounded by ringside cameras, Gervonta throws his head back in a roar of triumph after the stoppage.', credit: { author: 'Getty (via CBS Sports)', license: 'editorial — local test use', source: 'https://www.cbssports.com/boxing/news/gervonta-davis-vs-ryan-garcia-fight-results-highlights-tank-scores-tko-with-vicious-body-shot/live/' } },
+      { round: 'ROUND 2', img: 'moments/gallery/tank-g1.jpg', caption: 'Garcia crumples to the canvas in his "KING RY" trunks as Tank looms over the first knockdown of the night.', credit: { author: 'AP (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/10073347-gervonta-davis-defeats-ryan-garcia-by-knockout-in-battle-of-lightweight-superstars' } },
+      { round: 'THE BODY SHOT', img: 'moments/gallery/tank-g2.jpg', caption: 'Folded on one knee against the ropes, unable to breathe after the seventh-round liver shot, Garcia is counted out.', credit: { author: 'AP (via Sky Sports)', license: 'editorial — local test use', source: 'https://www.skysports.com/boxing/news/12183/12864002/gervonta-davis-knocks-out-ryan-garcia-with-vicious-body-shot-to-stay-undefeated' } },
+      { round: 'TANK WINS', img: 'moments/gallery/tank-g3.jpg', caption: 'Surrounded by ringside cameras, Gervonta throws his head back in a roar of triumph after the stoppage.', credit: { author: 'Getty (via CBS Sports)', license: 'editorial — local test use', source: 'https://www.cbssports.com/boxing/news/gervonta-davis-vs-ryan-garcia-fight-results-highlights-tank-scores-tko-with-vicious-body-shot/live/' } },
     ],
     memento: {
       lead: [
@@ -282,7 +282,7 @@ export const fighters = [
     moment: {
       title: 'The somersault entrances, 1990s',
       text: 'Every ring walk was a production. He spent more on entrances than some fighters made in a career, then backed it up with one-punch finishes from impossible angles.',
-      realImg: '/moments/naseem-flip.jpg',
+      realImg: 'moments/naseem-flip.jpg',
       realImgKind: 'actual',
       realImgCaption: 'The entrance itself — Naseem flipping over the top rope, leopard trunks, on HBO.',
       realImgCredit: { author: 'Getty Images (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2363095-analysing-the-reign-of-prince-naseem-hamed' },
@@ -290,9 +290,9 @@ export const fighters = [
     beef: ['Marco Antonio Barrera (L, the reality check)', 'Kevin Kelley (war)', 'Wilfredo Vázquez'],
     verdict: 'The blueprint for showmanship. Lost the plot eventually, but for a decade he was a circus you couldn\'t look away from.',
     gallery: [
-      { round: 'ICONIC NASEEM', img: '/moments/gallery/naseem-g1.jpg', caption: 'Lit by the neon MGM Grand sign, the Prince throws up a defiant "number one" days before facing Barrera in 2001.', credit: { author: 'Getty / Allsport (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2363095-analysing-the-reign-of-prince-naseem-hamed' } },
-      { round: 'vs KELLEY', img: '/moments/gallery/naseem-g2.jpg', caption: 'Arms flung skyward in his leopard "PRINCE" trunks, Hamed stands over a flattened opponent — pure showman triumph.', credit: { author: 'The Fight City', license: 'editorial — local test use', source: 'https://www.thefightcity.com/hamed-vs-kelley-prince-naseem-hamed-kevin-kelley-boxing/' } },
-      { round: 'vs KELLEY', img: '/moments/gallery/naseem-g3.jpg', caption: 'Snarling in leopard print, Hamed drives a straight right flush into Kevin Kelley during their savage 1997 MSG war.', credit: { author: 'The Fight City', license: 'editorial — local test use', source: 'https://www.thefightcity.com/hamed-vs-kelley-prince-naseem-hamed-kevin-kelley-boxing/' } },
+      { round: 'ICONIC NASEEM', img: 'moments/gallery/naseem-g1.jpg', caption: 'Lit by the neon MGM Grand sign, the Prince throws up a defiant "number one" days before facing Barrera in 2001.', credit: { author: 'Getty / Allsport (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2363095-analysing-the-reign-of-prince-naseem-hamed' } },
+      { round: 'vs KELLEY', img: 'moments/gallery/naseem-g2.jpg', caption: 'Arms flung skyward in his leopard "PRINCE" trunks, Hamed stands over a flattened opponent — pure showman triumph.', credit: { author: 'The Fight City', license: 'editorial — local test use', source: 'https://www.thefightcity.com/hamed-vs-kelley-prince-naseem-hamed-kevin-kelley-boxing/' } },
+      { round: 'vs KELLEY', img: 'moments/gallery/naseem-g3.jpg', caption: 'Snarling in leopard print, Hamed drives a straight right flush into Kevin Kelley during their savage 1997 MSG war.', credit: { author: 'The Fight City', license: 'editorial — local test use', source: 'https://www.thefightcity.com/hamed-vs-kelley-prince-naseem-hamed-kevin-kelley-boxing/' } },
     ],
     memento: {
       lead: [
