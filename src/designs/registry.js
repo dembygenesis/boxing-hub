@@ -9,6 +9,7 @@ import Design8 from './design8/Design8.jsx'
 import Design9 from './design9/Design9.jsx'
 import Design10 from './design10/Design10.jsx'
 import Design11 from './design11/Design11.jsx'
+import Design12 from './design12/Design12.jsx'
 
 // ============================================================
 //  DESIGN REGISTRY
@@ -119,8 +120,17 @@ export const designs = [
     title: 'The Memento, Clean',
     date: '2026-06-21',
     note: 'Dropped "names" + "who\'s next". Moment widened to gallery width. Closing line dialed back to just-above the prose.',
-    current: true,
+    current: false,
     Component: Design11,
+  },
+  {
+    id: 'design12',
+    label: 'Design 12',
+    title: 'Full Roster · Componentized',
+    date: '2026-06-21',
+    note: 'Every fighter gets the full treatment — round-by-round gallery + memento ending. Built from shared <storyKit> components.',
+    current: true,
+    Component: Design12,
   },
 ]
 

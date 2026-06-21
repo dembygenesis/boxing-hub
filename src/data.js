@@ -81,6 +81,18 @@ export const fighters = [
     },
     beef: ['Errol Spence Jr. (W, TKO)', 'Canelo Álvarez (W, up two divisions)', 'Israil Madrimov (W)'],
     verdict: 'The purest boxing brain of his generation. History will rank him far higher than his era ever did.',
+    gallery: [
+      { round: 'ROUND 2', img: '/moments/gallery/crawford-g1.jpg', caption: 'Spence sits dazed on the canvas for the first time in his career as Crawford stalks away.', credit: { author: 'Getty (via The Fight City)', license: 'editorial — local test use', source: 'https://www.thefightcity.com/spence-vs-crawford-virtuoso-performance-boxing/' } },
+      { round: 'ROUND 7', img: '/moments/gallery/crawford-g2.jpg', caption: 'Crawford rips home a clean shot that snaps Spence\'s head sideways in a spray of sweat.', credit: { author: 'Getty (via The Fight City)', license: 'editorial — local test use', source: 'https://www.thefightcity.com/spence-vs-crawford-virtuoso-performance-boxing/' } },
+      { round: 'THE FINISH', img: '/moments/gallery/crawford-g3.jpg', caption: 'Referee Harvey Dock throws his arms wide in round nine — the TKO, and the undisputed crown.', credit: { author: 'Getty (via The Fight City)', license: 'editorial — local test use', source: 'https://www.thefightcity.com/spence-vs-crawford-virtuoso-performance-boxing/' } },
+    ],
+    memento: {
+      lead: [
+        'He never got the fall — he got the vindication. After Spence there was nowhere left to be doubted: he kept moving up, kept being the most complete man in any room he walked into. He stands ',
+        { hl: '41–0' }, ', ', { hl: '31 KOs' }, ', undefeated and undisputed across multiple divisions — the slept-on genius who finally made the whole sport say his name.',
+      ],
+      closing: 'They spent his prime pretending not to see him. He just never lost. Eventually that became impossible to ignore.',
+    },
   },
   {
     id: 'broner',
@@ -108,6 +120,17 @@ export const fighters = [
     },
     beef: ['Mikey Garcia (L)', 'Marcos Maidana (L)', 'Manny Pacquiao (L)'],
     verdict: 'A first-ballot what-if. The talent was Hall of Fame. The discipline never showed up.',
+    gallery: [
+      { round: 'vs DeMARCO', img: '/moments/gallery/broner-g1.jpg', caption: 'Alone on the corner stool at Boardwalk Hall — the calm before he dismantled DeMarco for the lightweight crown.', credit: { author: 'Bryan Horowitz', license: 'CC BY-SA 2.0', source: 'https://commons.wikimedia.org/wiki/File:Adrien_Broner_2012.jpg' } },
+      { round: 'THE WIN', img: '/moments/gallery/broner-g2.jpg', caption: 'Red-robed with the belt over his shoulder, swarmed by his entourage — the absolute peak of the promise.', credit: { author: 'Bryan Horowitz', license: 'CC BY-SA 2.0', source: 'https://commons.wikimedia.org/wiki/File:Adrien_Broner_with_his_new_belt.jpg' } },
+    ],
+    memento: {
+      lead: [
+        'And then the talent ran out of road. The losses came — Maidana, Garcia, Pacquiao — and the headlines drifted from the ring to everything outside it. The four-division champion never got the redemption arc; he became the warning instead. He sits ',
+        { hl: '35–4–1' }, ', ', { hl: '24 KOs' }, ', a Hall-of-Fame gift wrapped around a career that never quite arrived.',
+      ],
+      closing: 'The most talented man in the building, every single time. And somehow never enough.',
+    },
   },
   {
     id: 'tyson',
@@ -130,6 +153,18 @@ export const fighters = [
     },
     beef: ['Evander Holyfield (the ear)', 'Buster Douglas (the upset)', 'Lennox Lewis'],
     verdict: 'The most frightening peak boxing has ever produced. Whether it lasted is the tragedy.',
+    gallery: [
+      { round: '1988', img: '/moments/gallery/tyson-g1.jpg', caption: 'Tyson looms over a buckling Michael Spinks against the Trump Plaza ropes during the 91-second demolition.', credit: { author: 'Bill Apter / KO Magazine', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_knocks_out_Michael_Spinks.jpg' } },
+      { round: '91 SECONDS', img: '/moments/gallery/tyson-g2.jpg', caption: 'Spinks sprawled flat as the referee waves it off and Tyson stands over the wreckage — fight over at 91 seconds.', credit: { author: 'El Gráfico #3587', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_knocks_out_Michael_Spinks_(2).jpg' } },
+      { round: '1986', img: '/moments/gallery/tyson-g3.jpg', caption: 'A 20-year-old Tyson rips a right that sends Trevor Berbick lurching sideways — the night he became the youngest heavyweight champ.', credit: { author: 'Jeff Robins / AP', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Mike_Tyson_vs._Trevor_Berbick.jpg' } },
+    ],
+    memento: {
+      lead: [
+        'The terror couldn\'t hold. Buster Douglas broke the spell in Tokyo, prison broke the man, and the bitten ear broke whatever was left of the myth. He faded, went broke, got the face tattoo — and then, impossibly, kept going, climbing back through the ropes at 58 just to feel it again. He walked away ',
+        { hl: '50–6' }, ', ', { hl: '44 KOs' }, ', and a first-ballot Hall of Famer in ', { hl: '2011' }, '.',
+      ],
+      closing: 'For five years he was the scariest man alive. The thirty since have been the more human story.',
+    },
   },
   {
     id: 'ali',
@@ -152,6 +187,18 @@ export const fighters = [
     },
     beef: ['Joe Frazier (3 wars)', 'George Foreman', 'Sonny Liston'],
     verdict: 'The standard everyone else is measured against. Not just for fighting.',
+    gallery: [
+      { round: 'ROPE-A-DOPE', img: '/moments/gallery/ali-g1.jpg', caption: 'Foreman lunges with a heavy right while Ali leans back into the ropes, letting it sail past — draining the champion punch by punch.', credit: { author: 'Unknown', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Foreman_tira_golpe_a_clay.jpg' } },
+      { round: 'ROUND 7', img: '/moments/gallery/ali-g2.jpg', caption: 'Ali\'s straight right cracks home and sends a spray of sweat flying off Foreman\'s head.', credit: { author: 'Ed Kolenovsky / AP', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Muhammad_Ali%27s_right_knocks_perspiration_from_head_of_George_Foreman_in_the_7th_round.jpg' } },
+      { round: 'THE FINISH', img: '/moments/gallery/ali-g3.jpg', caption: 'Foreman slumps to his knees as the referee moves in and Ali waits in the far corner — the upset complete.', credit: { author: 'United Press International', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Muhammad_Ali_standing_over_George_Foreman.jpg' } },
+    ],
+    memento: {
+      lead: [
+        'The mouth that never stopped eventually went quiet. He fought three years too long, lost to Holmes and Berbick, and Parkinson\'s slowly took the float and the voice — but never the meaning. In 1996 the world watched his trembling hand light the Olympic flame and understood exactly what it was seeing. He left the ring ',
+        { hl: '56–5' }, ', ', { hl: '37 KOs' }, ', and left us on June 3, ', { hl: '2016' }, '.',
+      ],
+      closing: 'He told us he was the greatest until we believed it. Then he spent a lifetime proving it was never only about boxing.',
+    },
   },
   {
     id: 'canelo',
@@ -174,6 +221,18 @@ export const fighters = [
     },
     beef: ['Gennady Golovkin (3 fights)', 'Floyd Mayweather (L, his only real schooling)', 'Dmitry Bivol (L)'],
     verdict: 'The most complete fighter of his generation. The A-side of the whole sport.',
+    gallery: [
+      { round: 'ROUND 11', img: '/moments/gallery/canelo-g1.jpg', caption: 'Canelo plants his feet and rips a thudding right hand flush onto Plant, snapping his head back along the ropes.', credit: { author: 'Al Bello / Getty', license: 'editorial — local test use', source: 'https://www.cbsnews.com/losangeles/news/canelo-alvarez-stops-caleb-plant-to-become-undisputed-168-pound-champ/' } },
+      { round: 'THE KNOCKDOWN', img: '/moments/gallery/canelo-g2.jpg', caption: 'Canelo wheels away in triumph the instant Plant crashes to the canvas in the 11th — the beginning of the end.', credit: { author: 'AP / Steve Marcus (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2950210-canelo-alvarez-beats-caleb-plant-via-tko-to-unify-super-middleweight-titles' } },
+      { round: 'UNDISPUTED', img: '/moments/gallery/canelo-g3.jpg', caption: 'Crowned and draped in all four belts before the Mexican flag — the division\'s first undisputed champion.', credit: { author: 'Al Bello / Getty', license: 'editorial — local test use', source: 'https://www.cbsnews.com/losangeles/news/canelo-alvarez-stops-caleb-plant-to-become-undisputed-168-pound-champ/' } },
+    ],
+    memento: {
+      lead: [
+        'There was no fall — just the climb leveling off at the summit. The losses came (a schooling from Mayweather, a night Bivol was simply bigger), but the red-headed kid from Guadalajara never stopped being the name the whole sport is built around. He stands ',
+        { hl: '62–2–2' }, ', ', { hl: '39 KOs' }, ', undisputed, and still the A-side every time the lights come on.',
+      ],
+      closing: 'When boxing needs a main event, it still calls the same number. It has for over a decade.',
+    },
   },
   {
     id: 'tank',
@@ -196,6 +255,18 @@ export const fighters = [
     },
     beef: ['Ryan Garcia (W)', 'Rolly Romero', 'Frank Martin'],
     verdict: 'The most must-see knockout artist in the sport right now. Appointment violence.',
+    gallery: [
+      { round: 'ROUND 2', img: '/moments/gallery/tank-g1.jpg', caption: 'Garcia crumples to the canvas in his "KING RY" trunks as Tank looms over the first knockdown of the night.', credit: { author: 'AP (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/10073347-gervonta-davis-defeats-ryan-garcia-by-knockout-in-battle-of-lightweight-superstars' } },
+      { round: 'THE BODY SHOT', img: '/moments/gallery/tank-g2.jpg', caption: 'Folded on one knee against the ropes, unable to breathe after the seventh-round liver shot, Garcia is counted out.', credit: { author: 'AP (via Sky Sports)', license: 'editorial — local test use', source: 'https://www.skysports.com/boxing/news/12183/12864002/gervonta-davis-knocks-out-ryan-garcia-with-vicious-body-shot-to-stay-undefeated' } },
+      { round: 'TANK WINS', img: '/moments/gallery/tank-g3.jpg', caption: 'Surrounded by ringside cameras, Gervonta throws his head back in a roar of triumph after the stoppage.', credit: { author: 'Getty (via CBS Sports)', license: 'editorial — local test use', source: 'https://www.cbssports.com/boxing/news/gervonta-davis-vs-ryan-garcia-fight-results-highlights-tank-scores-tko-with-vicious-body-shot/live/' } },
+    ],
+    memento: {
+      lead: [
+        'The story is still being written, and nobody has found the last page. Every opponent walks in believing this is the night — and walks out, eventually, the same way the rest did. He stands ',
+        { hl: '30–0–1' }, ', ', { hl: '28 KOs' }, ', the little man who sells out arenas on pure danger, still unbeaten, still one punch from ending any night early.',
+      ],
+      closing: 'Up on the cards, conscious, dangerous — and then gone. That\'s the whole show, and it hasn\'t missed yet.',
+    },
   },
   {
     id: 'naseem',
@@ -218,5 +289,17 @@ export const fighters = [
     },
     beef: ['Marco Antonio Barrera (L, the reality check)', 'Kevin Kelley (war)', 'Wilfredo Vázquez'],
     verdict: 'The blueprint for showmanship. Lost the plot eventually, but for a decade he was a circus you couldn\'t look away from.',
+    gallery: [
+      { round: 'ICONIC NASEEM', img: '/moments/gallery/naseem-g1.jpg', caption: 'Lit by the neon MGM Grand sign, the Prince throws up a defiant "number one" days before facing Barrera in 2001.', credit: { author: 'Getty / Allsport (via Bleacher Report)', license: 'editorial — local test use', source: 'https://bleacherreport.com/articles/2363095-analysing-the-reign-of-prince-naseem-hamed' } },
+      { round: 'vs KELLEY', img: '/moments/gallery/naseem-g2.jpg', caption: 'Arms flung skyward in his leopard "PRINCE" trunks, Hamed stands over a flattened opponent — pure showman triumph.', credit: { author: 'The Fight City', license: 'editorial — local test use', source: 'https://www.thefightcity.com/hamed-vs-kelley-prince-naseem-hamed-kevin-kelley-boxing/' } },
+      { round: 'vs KELLEY', img: '/moments/gallery/naseem-g3.jpg', caption: 'Snarling in leopard print, Hamed drives a straight right flush into Kevin Kelley during their savage 1997 MSG war.', credit: { author: 'The Fight City', license: 'editorial — local test use', source: 'https://www.thefightcity.com/hamed-vs-kelley-prince-naseem-hamed-kevin-kelley-boxing/' } },
+    ],
+    memento: {
+      lead: [
+        'The circus didn\'t tour forever. Marco Antonio Barrera finally did what the rule-book never could — boxed him, beat him, made him ordinary for a night — and the Prince was barely seen again. One more fight, a win over Manuel Calvo in 2002, and then, at just 28, he simply vanished from the ring. He finished ',
+        { hl: '36–1' }, ', ', { hl: '31 KOs' }, ' — a decade of pure spectacle and one cold dose of reality.',
+      ],
+      closing: 'He flipped over the top rope into rooms that had never seen anything like him. Then, just as suddenly, he was gone.',
+    },
   },
 ]
