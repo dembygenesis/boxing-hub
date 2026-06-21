@@ -79,9 +79,9 @@ body {
 
 .stage { flex: 1; min-width: 0; }
 
+/* On mobile, hide the iteration sidebar entirely — the stage takes the full
+   screen (you get whichever design is selected; default is the latest). */
 @media (max-width: 720px) {
-  .shell { flex-direction: column; }
-  .sidebar, .shell.is-collapsed .sidebar { width: 100%; height: auto; position: static; }
-  .sidebar-nav { flex-direction: row; overflow-x: auto; }
-  .sidebar-item { min-width: 200px; }
+  .sidebar { display: none; }
+  .stage { width: 100%; }
 }

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { fighters } from '../../data'
 import './storyKit.css'
 
@@ -187,21 +187,45 @@ function Lightbox({ items, index, onClose, onNav }) {
   )
 }
 
-export function FighterProfile({ fighter, onBack }) {
+// onPrev/onNext are optional — when provided, the profile becomes a swipeable,
+// looping feed (touch swipe + arrow keys + edge buttons). Designs that don't
+// pass them behave exactly as before.
+export function FighterProfile({ fighter, onBack, onPrev, onNext }) {
   const [lb, setLb] = useState(null)
+  const touch = useRef({ x: 0, y: 0 })
+  const connected = Boolean(onPrev || onNext)
+
   useEffect(() => {
     window.scrollTo(0, 0)
-    const onKey = (e) => e.key === 'Escape' && lb === null && onBack()
+    const onKey = (e) => {
+      if (lb !== null) return
+      if (e.key === 'Escape') onBack()
+      else if (e.key === 'ArrowRight' && onNext) onNext()
+      else if (e.key === 'ArrowLeft' && onPrev) onPrev()
+    }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [onBack, lb])
+  }, [onBack, onPrev, onNext, lb])
 
   const f = fighter
   const nav = (d) => setLb((i) => (i + d + f.gallery.length) % f.gallery.length)
+  const onTouchStart = (e) => { const t = e.changedTouches[0]; touch.current = { x: t.clientX, y: t.clientY } }
+  const onTouchEnd = (e) => {
+    if (lb !== null || !connected) return
+    const t = e.changedTouches[0]
+    const dx = t.clientX - touch.current.x
+    const dy = t.clientY - touch.current.y
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      if (dx < 0) onNext && onNext()
+      else onPrev && onPrev()
+    }
+  }
+  const pos = fighters.findIndex((x) => x.id === f.id)
 
   return (
-    <div className="sk-profile" style={{ '--accent': f.accent }}>
+    <div className="sk-profile" style={{ '--accent': f.accent }} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
       <button className="sk-back" onClick={onBack}>← roster</button>
+      {connected && <div className="sk-pos">{pos + 1} / {fighters.length}</div>}
 
       <section className="sk-fold">
         <Coalesce fighter={f} size="hero" />
@@ -225,6 +249,14 @@ export function FighterProfile({ fighter, onBack }) {
         ? <Memento fighter={f} />
         : <><MiniStats fighter={f} />
             <section className="sk-verdict"><div className="sk-verdict-kicker">THE VERDICT</div><p className="sk-verdict-text">"{f.verdict}"</p></section></>}
+
+      {connected && (
+        <>
+          <button className="sk-fnav sk-fnav-prev" onClick={onPrev} aria-label="Previous fighter">‹</button>
+          <button className="sk-fnav sk-fnav-next" onClick={onNext} aria-label="Next fighter">›</button>
+          <div className="sk-swipehint">‹ swipe ›</div>
+        </>
+      )}
 
       {lb !== null && f.gallery && <Lightbox items={f.gallery} index={lb} onClose={() => setLb(null)} onNav={nav} />}
     </div>

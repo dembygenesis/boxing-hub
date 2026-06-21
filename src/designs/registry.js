@@ -10,6 +10,7 @@ import Design9 from './design9/Design9.jsx'
 import Design10 from './design10/Design10.jsx'
 import Design11 from './design11/Design11.jsx'
 import Design12 from './design12/Design12.jsx'
+import Design13 from './design13/Design13.jsx'
 
 // ============================================================
 //  DESIGN REGISTRY
@@ -129,8 +130,17 @@ export const designs = [
     title: 'Full Roster · Componentized',
     date: '2026-06-21',
     note: 'Every fighter gets the full treatment — round-by-round gallery + memento ending. Built from shared <storyKit> components.',
-    current: true,
+    current: false,
     Component: Design12,
+  },
+  {
+    id: 'design13',
+    label: 'Design 13',
+    title: 'Connected Feed · Swipe Loop',
+    date: '2026-06-21',
+    note: 'Fighters connected into a looping feed — swipe / arrow-keys / edge-buttons through the whole roster. Sidebar hidden on mobile.',
+    current: true,
+    Component: Design13,
   },
 ]
 

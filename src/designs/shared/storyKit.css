@@ -125,6 +125,19 @@
 .sk-verdict-kicker { color: var(--muted); font-weight: 700; letter-spacing: 3px; font-size: 0.8rem; margin-bottom: 18px; }
 .sk-verdict-text { font-family: 'Anton', sans-serif; font-size: clamp(1.6rem, 5vw, 3rem); line-height: 1.15; background: linear-gradient(180deg, #fff, var(--accent) 160%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 
+/* ---------- CONNECTED FEED NAV (swipe / arrows) ---------- */
+.sk-pos { position: fixed; top: 18px; left: 50%; transform: translateX(-50%); z-index: 40; background: rgba(10,10,16,0.7); backdrop-filter: blur(10px); border: 1px solid #2a2a35; color: var(--muted); font-weight: 700; font-size: 0.72rem; letter-spacing: 1.5px; padding: 6px 13px; border-radius: 999px; }
+.sk-fnav { position: fixed; top: 50%; transform: translateY(-50%); z-index: 40; width: 46px; height: 46px; border-radius: 50%; background: rgba(10,10,16,0.55); backdrop-filter: blur(8px); border: 1px solid #2a2a35; color: #fff; font-size: 1.7rem; line-height: 1; cursor: pointer; opacity: 0.55; transition: opacity 0.2s, border-color 0.2s, transform 0.2s; }
+.sk-fnav:hover { opacity: 1; border-color: var(--accent); }
+.sk-fnav-prev { left: 14px; }
+.sk-fnav-prev:hover { transform: translateY(-50%) translateX(-3px); }
+.sk-fnav-next { right: 14px; }
+.sk-fnav-next:hover { transform: translateY(-50%) translateX(3px); }
+.sk-swipehint { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 40; color: var(--muted); font-size: 0.68rem; letter-spacing: 3px; text-transform: uppercase; background: rgba(10,10,16,0.6); backdrop-filter: blur(8px); padding: 6px 14px; border-radius: 999px; border: 1px solid #20202b; opacity: 0.7; animation: sk-hintpulse 2.6s ease-in-out infinite; }
+@keyframes sk-hintpulse { 0%,100% { opacity: 0.4; } 50% { opacity: 0.85; } }
+/* On phones the edge arrows crowd the content — lean on swipe, hide them */
+@media (max-width: 640px) { .sk-fnav { display: none; } }
+
 /* ---------- LIGHTBOX ---------- */
 .sk-lb { position: fixed; inset: 0; z-index: 100; background: rgba(4,4,7,0.94); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; padding: 4vh 4vw; animation: sk-fade 0.2s ease; }
 .sk-lb-figure { margin: 0; max-width: 1000px; max-height: 92vh; display: flex; flex-direction: column; }
